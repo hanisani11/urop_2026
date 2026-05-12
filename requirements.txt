@@ -4,7 +4,7 @@ pandas
 scikit-learn
 tqdm
 torcheval
-wandb
+wandb==0.16.6
 Bio
 protein_bert_pytorch
 tape-proteins

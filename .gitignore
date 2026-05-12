@@ -69,3 +69,22 @@ wandb/
 # System files
 .DS_Store
 Thumbs.db
+
+# datasets
+datasets/
+
+# training artifacts
+checkpoints/
+logs/
+outputs/
+wandb/
+
+# python cache
+__pycache__/
+*.pyc
+
+# notebooks
+.ipynb_checkpoints/
+
+# misc
+*.txt
